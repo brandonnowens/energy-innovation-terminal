@@ -29,7 +29,7 @@ def test_ghost_config_endpoint(client: TestClient):
     data = res.json()
     assert "ghost_api_url" in data
     assert "configured" in data
-    assert "portal_signup_url" in data
+    assert data["portal_signup_url"] == "https://www.aixenergy.io/membership/#/portal/signup"
 
 
 def test_ghost_tier_mapping():

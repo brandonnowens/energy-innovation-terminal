@@ -16,6 +16,10 @@ _SUPABASE_SESSION_POOLER_URL = "postgresql+psycopg2://postgres.muihufwteznnncvwq
 from pydantic import field_validator
 from pydantic_settings import BaseSettings
 
+# Public Ghost membership signup portal. The hash is part of the URL so
+# clients and Location headers open /membership/#/portal/signup.
+AIXENERGY_MEMBERSHIP_SIGNUP_URL = "https://www.aixenergy.io/membership/#/portal/signup"
+
 
 class Settings(BaseSettings):
     """Application settings loaded from environment variables."""
