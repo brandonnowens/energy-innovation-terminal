@@ -30,7 +30,7 @@ export const GHOST_SIGNIN_URL =
 
 export const GHOST_SIGNUP_URL =
   (import.meta.env.VITE_GHOST_SIGNUP_URL as string | undefined) ??
-  'https://www.aixenergy.io/#/portal/signup';
+  'https://www.aixenergy.io/membership/#/portal/signup';
 
 /**
  * Path on the Ghost site that reads the member session cookie and

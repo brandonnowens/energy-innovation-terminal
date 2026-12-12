@@ -6,7 +6,7 @@ from fastapi import APIRouter, Request, HTTPException, Depends, Header, status
 from pydantic import BaseModel
 from sqlalchemy.orm import Session
 
-from app.config import settings
+from app.config import AIXENERGY_MEMBERSHIP_SIGNUP_URL, settings
 from app.database import get_db
 from app.models.user import User
 from app.services.ghost_service import ghost_service
@@ -35,7 +35,7 @@ def get_ghost_config():
     return {
         "ghost_api_url": getattr(settings, "ghost_api_url", ""),
         "configured": bool(getattr(settings, "ghost_admin_api_key", "")),
-        "portal_signup_url": f"{getattr(settings, 'ghost_api_url', '').rstrip('/')}/#/portal/signup" if getattr(settings, "ghost_api_url", "") else ""
+        "portal_signup_url": AIXENERGY_MEMBERSHIP_SIGNUP_URL,
     }
 
 
