@@ -7,10 +7,10 @@ A high-performance intelligence and decision-support terminal indexing 56,413 ac
 
 > **LEGAL, ETHICS & PUBLIC RECORDS COMPLIANCE NOTICE**
 > 
-> - **Independent Research Platform**: The *Energy Innovation Terminal* and *U.S. Energy Innovation Database* are independent computational research and decision-support tools created by Clean Energy Research, LLC outside of any official government agency capacity. This platform is **NOT** an official tool, publication, or service of NYSERDA, the State of New York, the US Department of Energy (DOE), ARPA-E, CEC, MassCEC, NSF, or any other government entity. No endorsement, sponsorship, or official affiliation is stated or implied.
-> - **Exclusively Public Open Records**: All solicitations, awards, dockets, and patent linkages are compiled **strictly from publicly accessible open government records** (e.g., NY Open Data, Grants.gov, USAspending, official agency portals, USPTO). No non-public, internal, confidential, or deliberative agency data is used or contained herein.
+> - **Independent Research Platform**: The *Energy Innovation Terminal* and *U.S. Energy Innovation Database* are independent computational research and decision-support tools created by Clean Energy Research, LLC outside of any official government agency capacity. This platform is **NOT** an official tool, publication, or service of the US Department of Energy (DOE), ARPA-E, NSF, or any federal or state energy agency or government entity. No endorsement, sponsorship, or official affiliation is stated or implied.
+> - **Exclusively Public Open Records**: All solicitations, awards, dockets, and patent linkages are compiled **strictly from publicly accessible open government records** (e.g., Grants.gov, USAspending, official federal and state agency portals, USPTO). No non-public, internal, confidential, or deliberative agency data is used or contained herein.
 > - **Resource Separation**: No government equipment, official working hours, facilities, or public agency funds were used in the creation or hosting of this platform.
-> - **No Official Standing or Funding Guarantee**: Use of this platform does not constitute an official grant application, nor does it guarantee funding, evaluation preference, or scoring advantage with NYSERDA, US DOE, or any funding organization. Official applications must be submitted via each agency's designated portal.
+> - **No Official Standing or Funding Guarantee**: Use of this platform does not constitute an official grant application, nor does it guarantee funding, evaluation preference, or scoring advantage with US DOE or any federal, state, or private funding organization. Official applications must be submitted via each agency's designated portal.
 > - **Nominative Fair Use**: All agency names, acronyms, and logos are used solely for nominative identification and public-interest informational reference under 15 U.S.C. § 1125.
 
 ---
@@ -38,7 +38,7 @@ A high-performance intelligence and decision-support terminal indexing 56,413 ac
    - Instant compliance matrices, reviewer scoring rubrics, and red-team win angles.
 
 3. **Nationwide Opportunities Index (`/opportunities`)**
-   - Active and recurring solicitations from **US DOE (EERE, ARPA-E, OCED, MESC), CEC (EPIC, Clean Transportation), MassCEC, NYSERDA, NSF, SBIR/STTR, and 140+ state energy agencies & utilities**.
+   - Active and recurring solicitations from **US DOE (EERE, ARPA-E, OCED, MESC), CEC (EPIC, Clean Transportation), MassCEC, NSF, SBIR/STTR, and 140+ state energy agencies & utilities**.
    - Automated deadline extraction, cost-share requirements, and concept paper requirements.
 
 4. **Historical Awards & GIS Map Studio (`/awards`)**
@@ -72,7 +72,7 @@ A high-performance intelligence and decision-support terminal indexing 56,413 ac
 | Jurisdiction / Tier | Covered Agencies & Entities |
 | :--- | :--- |
 | **Federal** | US Department of Energy (DOE), ARPA-E, NSF, SBIR/STTR, Grants.gov, USAspending |
-| **State Energy Offices** | California Energy Commission (CEC), MassCEC (MA), NYSERDA (NY), Colorado CEO, Illinois DCEO, Iowa IEDA, Maine Efficiency, Maryland MEA, Minnesota Commerce, New Mexico EMNRD, NJEDA (NJ), Pennsylvania DEP, Texas SECO, Virginia Energy, Washington Commerce, Wisconsin OEI |
+| **State Energy Offices** | California Energy Commission (CEC), MassCEC (MA), Colorado CEO, Illinois DCEO, Iowa IEDA, Maine Efficiency, Maryland MEA, Minnesota Commerce, New Mexico EMNRD, NJEDA (NJ), Pennsylvania DEP, Texas SECO, Virginia Energy, Washington Commerce, Wisconsin OEI |
 | **Utilities & Authorities** | ConEd, National Grid, NYPA, LIPA, NYSEG, Orange & Rockland, Central Hudson, PSEG LI, RG&E, and Nationwide Utility Registry |
 | **Philanthropic & Venture** | Breakthrough Energy, Gates Foundation, Bezos Earth Fund, Hewlett, MacArthur, Kresge, Barr, VC rounds & USPTO patents |
 
@@ -106,7 +106,7 @@ Layer 3: Strategic Reasoning & Capital Stacking
 
 ```bash
 # Clone and enter project
-cd nyserda-innovation-match
+cd energy-innovation-terminal
 
 # Create .env from example
 copy .env.example .env
@@ -197,7 +197,7 @@ docker build -t energy-innovation-terminal:latest .
 
 # Run container pointing to managed PostgreSQL cluster (e.g. AWS RDS, Google Cloud SQL, Neon, Supabase)
 docker run -d -p 8000:8000 \
-  -e DATABASE_URL="postgresql+psycopg2://user:password@pg-host:5432/nyserda_innovation" \
+  -e DATABASE_URL="postgresql+psycopg2://user:password@pg-host:5432/energy_innovation" \
   -e ENVIRONMENT="production" \
   -e JWT_SECRET_KEY="your-production-secret-key" \
   -e OPENAI_API_KEY="your-openai-key" \
@@ -220,7 +220,7 @@ docker run -d -p 8000:8000 \
 
 | Variable | Default | Purpose |
 | :--- | :--- | :--- |
-| `DATABASE_URL` | `postgresql+psycopg2://postgres:postgres@127.0.0.1:5432/nyserda_innovation` | Primary PostgreSQL database connection string |
+| `DATABASE_URL` | `postgresql+psycopg2://postgres:postgres@127.0.0.1:5432/energy_innovation` | Primary PostgreSQL database connection string |
 | `ENVIRONMENT` | `production` | Runtime mode (`development`, `staging`, `production`) |
 | `ENABLE_BACKGROUND_SCHEDULERS` | `false` | In-process daily and hourly jobs. Production refresh is GitHub Actions. |
 | `SKIP_STARTUP_WARM` | `false` | Skip loading the opportunity corpus during API startup. The container sets `true`. |
