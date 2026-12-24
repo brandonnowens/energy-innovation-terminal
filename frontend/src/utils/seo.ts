@@ -24,9 +24,11 @@ export function updatePageMeta({
   keywords,
 }: MetaTagsConfig) {
   // 1. Update Title
-  const fullTitle = title.includes('Energy Innovation Terminal')
-    ? title
-    : `${title} | Energy Innovation Terminal`;
+  const brandSuffix = 'AIxEnergy';
+  const normalizedTitle = title.replace(/\s*\|\s*Energy Innovation Terminal\s*$/i, '').trim();
+  const fullTitle = normalizedTitle.includes(brandSuffix)
+    ? normalizedTitle
+    : `${normalizedTitle} | ${brandSuffix}`;
   document.title = fullTitle;
 
   // 2. Helper to set or create meta tags

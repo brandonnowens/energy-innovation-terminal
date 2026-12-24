@@ -67,7 +67,7 @@ type SnapshotData = {
 
 export default function FoaFitSnapshot() {
   useSEO({
-    title: 'FOA / Company Fit Snapshot | Energy Innovation Terminal',
+    title: 'FOA / Company Fit Snapshot | AIxEnergy',
     description: 'Get a one-page FOA/company fit snapshot showing which federal and state funding solicitation classes match your hardtech company — and which to avoid.',
   });
 

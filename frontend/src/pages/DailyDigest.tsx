@@ -48,7 +48,7 @@ export default function DailyDigest() {
   const [selectedRecipient, setSelectedRecipient] = useState<{ id?: number | string | null; name?: string | null } | null>(null);
 
   useSEO({
-    title: 'Daily Energy Innovation Intelligence Digest | Energy Innovation Terminal',
+    title: 'Daily Energy Innovation Intelligence Digest | AIxEnergy',
     description: 'Automated morning briefing analyzing active energy innovation funding solicitations, upcoming deadlines, venture attributions, and regulatory proceedings.',
   });
 
