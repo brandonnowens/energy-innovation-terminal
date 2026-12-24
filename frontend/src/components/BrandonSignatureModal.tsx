@@ -253,7 +253,7 @@ export function BrandonSignatureModal({ isOpen, onClose }: BrandonSignatureModal
               </div>
             </div>
             <a
-              href="https://aixenergy.io"
+              href="https://www.aixenergy.io/"
               target="_blank"
               rel="noopener noreferrer"
               className="px-3 py-1.5 rounded-lg text-xs font-bold bg-cyan-600 hover:bg-cyan-500 text-white flex items-center justify-center gap-1.5 shrink-0 transition-colors shadow-xs"
