@@ -36,8 +36,8 @@
 
     <!-- Twitter / X Cards -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:site" content="@aixenergy" />
-    <meta name="twitter:creator" content="@aixenergy" />
+    <meta name="twitter:site" content="@AIxEnergyJournl" />
+    <meta name="twitter:creator" content="@AIxEnergyJournl" />
     <meta name="twitter:url" content="https://terminal.aixenergy.io/" />
     <meta name="twitter:title" content="U.S. Energy Innovation Database | Clean Energy Research" />
     <meta name="twitter:description" content="The U.S. Energy Innovation Database indexing 56,000+ solicitations, 29,300+ awards, $104B+ public funding, and patent-to-venture linkages across US DOE, ARPA-E, NSF, CEC, MassCEC, and 140+ utilities." />
@@ -78,13 +78,35 @@
         },
         {
           "@type": "Organization",
+          "@id": "https://www.aixenergy.io/#organization",
+          "name": "AIxEnergy",
+          "legalName": "Clean Energy Research, LLC",
+          "url": "https://www.aixenergy.io/",
+          "sameAs": [
+            "https://x.com/AIxEnergyJournl",
+            "https://www.linkedin.com/company/aixenergy"
+          ]
+        },
+        {
+          "@type": "Organization",
           "@id": "https://terminal.aixenergy.io/#organization",
           "name": "Clean Energy Research, LLC",
-          "url": "https://terminal.aixenergy.io",
+          "legalName": "Clean Energy Research, LLC",
+          "url": "https://terminal.aixenergy.io/",
           "logo": {
             "@type": "ImageObject",
             "url": "https://terminal.aixenergy.io/favicon.png"
-          }
+          },
+          "brand": {
+            "@id": "https://www.aixenergy.io/#organization"
+          },
+          "parentOrganization": {
+            "@id": "https://www.aixenergy.io/#organization"
+          },
+          "sameAs": [
+            "https://www.aixenergy.io/",
+            "https://x.com/AIxEnergyJournl"
+          ]
         },
         {
           "@type": "SoftwareApplication",
@@ -94,6 +116,12 @@
           "operatingSystem": "All",
           "url": "https://terminal.aixenergy.io/",
           "description": "Upstream market intelligence terminal for energy innovation grants, patents, venture capital, and institutional solicitations.",
+          "publisher": {
+            "@id": "https://terminal.aixenergy.io/#organization"
+          },
+          "brand": {
+            "@id": "https://www.aixenergy.io/#organization"
+          },
           "offers": {
             "@type": "Offer",
             "price": "0",
@@ -163,6 +191,11 @@
   </head>
   <body class="h-full bg-[#f8fafc] text-slate-800 antialiased overflow-hidden selection:bg-cyan-500/20 selection:text-cyan-900">
     <div id="root" class="h-full"></div>
+    <noscript>
+      <footer style="padding:1rem;font-family:Inter,system-ui,sans-serif">
+        Published by Clean Energy Research, LLC. Part of <a href="https://www.aixenergy.io/">AIxEnergy</a>.
+      </footer>
+    </noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

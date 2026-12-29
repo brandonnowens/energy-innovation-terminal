@@ -919,7 +919,7 @@ export default function Layout() {
             </button>
 
             <a
-              href="https://aixenergy.io"
+              href="https://www.aixenergy.io/"
               target="_blank"
               rel="noopener noreferrer"
               className={clsx(
@@ -928,7 +928,7 @@ export default function Layout() {
                   ? "bg-white/[0.02] hover:bg-white/[0.06] text-slate-300 hover:text-white border-transparent hover:border-cyan-500/30"
                   : "bg-slate-100 hover:bg-slate-200 text-slate-700 hover:text-slate-950 border-slate-200 hover:border-cyan-500/30"
               )}
-              title="AIxEnergy (aixenergy.io)"
+              title="AIxEnergy (www.aixenergy.io)"
             >
               <img src="/aixenergy-logo.webp" alt="AIxEnergy" className="w-3.5 h-3.5 rounded-full object-cover shrink-0" />
               <span>Part of <strong className="text-cyan-400 group-hover:underline">AIxEnergy</strong> ↗</span>
