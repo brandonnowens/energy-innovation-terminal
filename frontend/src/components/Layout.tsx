@@ -650,11 +650,11 @@ export default function Layout() {
       {/* AIxEnergy Link */}
       <div className="px-3 py-2 border-t border-transparent bg-white/[0.01]">
         <a
-          href="https://aixenergy.io"
+          href="https://www.aixenergy.io/"
           target="_blank"
           rel="noopener noreferrer"
           className="flex items-center gap-2.5 px-3 py-2 rounded-xl bg-gradient-to-r from-slate-900/90 to-slate-800/80 hover:from-cyan-950/40 hover:to-slate-900 border border-transparent hover:border-cyan-500/40 text-slate-300 hover:text-white transition-all shadow-xs group"
-          title="AIxEnergy (aixenergy.io)"
+          title="AIxEnergy"
         >
           <img
             src="/aixenergy-logo.webp"
@@ -816,7 +816,7 @@ export default function Layout() {
 
             {/* Return to AIxEnergy Parent Site */}
             <a
-              href="https://aixenergy.io"
+              href="https://www.aixenergy.io/"
               target="_blank"
               rel="noopener noreferrer"
               className={clsx(
@@ -825,14 +825,14 @@ export default function Layout() {
                   ? "bg-slate-800/70 hover:bg-slate-800 text-slate-200 border-white/10 hover:border-cyan-500/40 hover:text-white"
                   : "bg-slate-100 hover:bg-slate-200 text-slate-800 border-slate-200 hover:border-cyan-500/40 hover:text-slate-950"
               )}
-              title="AIxEnergy (aixenergy.io)"
+              title="AIxEnergy"
             >
               <img
                 src="/aixenergy-logo.webp"
                 alt="AIxEnergy"
                 className="w-4 h-4 rounded-full object-cover shrink-0 ring-1 ring-cyan-500/40 group- transition-transform"
               />
-              <span className="hidden sm:inline font-bold">AIxEnergy.io</span>
+              <span className="hidden sm:inline font-bold">AIxEnergy</span>
               <span className="text-sm text-cyan-400  transition-transform">↗</span>
             </a>
 
@@ -919,7 +919,7 @@ export default function Layout() {
             </button>
 
             <a
-              href="https://aixenergy.io"
+              href="https://www.aixenergy.io/"
               target="_blank"
               rel="noopener noreferrer"
               className={clsx(
@@ -928,7 +928,7 @@ export default function Layout() {
                   ? "bg-white/[0.02] hover:bg-white/[0.06] text-slate-300 hover:text-white border-transparent hover:border-cyan-500/30"
                   : "bg-slate-100 hover:bg-slate-200 text-slate-700 hover:text-slate-950 border-slate-200 hover:border-cyan-500/30"
               )}
-              title="AIxEnergy (aixenergy.io)"
+              title="AIxEnergy"
             >
               <img src="/aixenergy-logo.webp" alt="AIxEnergy" className="w-3.5 h-3.5 rounded-full object-cover shrink-0" />
               <span>Part of <strong className="text-cyan-400 group-hover:underline">AIxEnergy</strong> ↗</span>
