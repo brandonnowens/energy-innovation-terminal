@@ -895,7 +895,7 @@ function CopyBriefButton({ data }: { data: AnalysisResponse }) {
 export default function AnalyzeProject() {
   const navigate = useNavigate();
   useSEO({
-    title: 'Energy Innovation Grant Match Engine & Funding Stacks',
+    title: 'U.S. Energy Innovation Database | AIxEnergy™',
     description: 'Autonomous AI matching engine evaluating energy innovation proposals against 56,000+ solicitations, DOE funding opportunities, ARPA-E, NSF, and 140+ utilities to engineer non-dilutive capital stacks.',
     canonicalUrl: 'https://terminal.aixenergy.io/',
     keywords: [
